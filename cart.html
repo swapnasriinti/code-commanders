@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cart - Mini Mart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Mini Mart</div>
+    <nav>
+        <a href="productlist.html">Products</a>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<div class="cart-container">
+
+    <!-- CART ITEMS -->
+    <div class="cart-items">
+
+        <div class="cart-item">
+            <img src="images/img1.jpg">
+            <div class="cart-details">
+                <h3>Mini Diaries</h3>
+                <p>₹400</p>
+                <div class="cart-actions">
+                    <input type="number" value="1" min="1">
+                    <button>Remove</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-item">
+            <img src="images/img2.jpg">
+            <div class="cart-details">
+                <h3>Books</h3>
+                <p>₹250</p>
+                <div class="cart-actions">
+                    <input type="number" value="1" min="1">
+                    <button>Remove</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="cart-summary">
+        <h2>Price Details</h2>
+        <p>Subtotal: ₹650</p>
+        <p>Delivery: ₹0</p>
+        <hr>
+        <h3>Total: ₹650</h3>
+        <a href="checkout.html">
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
